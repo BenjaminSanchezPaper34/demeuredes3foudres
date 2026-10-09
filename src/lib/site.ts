@@ -19,7 +19,7 @@ export const SITE = {
     pays: "FR",
     paysNom: "France",
   },
-  geo: { lat: 43.4869, lng: 3.3486 },
+  geo: { lat: 43.50737, lng: 3.36848 }, // relevé sur la carte Google de la page contact (03/10/2026)
   telephone: "+33777234680",
   telephoneAffiche: "07 77 23 46 80",
   email: "dd3foudres@gmail.com",
