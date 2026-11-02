@@ -15,6 +15,10 @@ const ancienSite = [
   ["/phone/les-chambres.html", "/chambres"],
   ["/phone/activites.html", "/caux-et-ses-environs"],
   ["/phone/contact.html", "/contact"],
+  // Pages ajoutées à l'ancien site en octobre 2026 (réservation directe, pages légales)
+  ["/reserver.html", "/reserver"],
+  ["/mentions-legales.html", "/mentions-legales"],
+  ["/confidentialite.html", "/confidentialite"],
 ];
 
 const nextConfig: NextConfig = {

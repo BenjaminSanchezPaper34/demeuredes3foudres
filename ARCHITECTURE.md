@@ -213,3 +213,10 @@ Non bloquants mais à cadrer :
 3. `DESIGN.md` — direction artistique, à valider avant la première ligne de code.
 4. Build section par section.
 5. Vérification (checklist studio) puis bascule DNS.
+
+### Check-list de bascule (ajouts au fil de l'exploitation de l'ancien site)
+
+- [ ] `/mentions-legales` et `/confidentialite` présentes dans `sitemap.xml` (FR + EN) et liées depuis le pied de page : vérifié dans le code le 02/11/2026, à revérifier sur le déployé.
+- [ ] Redirections 301 de l'ancien site actives, y compris les pages ajoutées en octobre 2026 : `/reserver.html`, `/mentions-legales.html`, `/confidentialite.html` (`next.config.ts`).
+- [ ] Page de remerciement après paiement : l'ancien site a `merci.html`, réglée comme URL de retour dans Smoobu (Moteur de réservations › Réservé avec succès). Créer l'équivalent sur le nouveau site ou changer l'URL dans Smoobu le jour de la bascule.
+- [ ] Après bascule : soumettre le nouveau sitemap dans Search Console et Bing, demander l'indexation de l'accueil, des chambres et de la réservation ; contrôler les pages légales dans le rapport d'indexation (sur l'ancien site au 02/11/2026 : mentions légales « détectée, non indexée », confidentialité inconnue de Google).
