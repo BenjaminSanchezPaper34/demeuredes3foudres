@@ -62,7 +62,7 @@ export function MentionsLegales({ lang }: { lang: Lang }) {
 
         <Bloc titre={fr ? "Conception et réalisation" : "Design and development"}>
           <p>
-            Paper34 —{" "}
+            Paper34 :{" "}
             <a href="https://paper34.fr" className="lien text-lie" target="_blank" rel="noopener noreferrer">
               paper34.fr
             </a>
